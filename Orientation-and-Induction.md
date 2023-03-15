@@ -1,4 +1,4 @@
-### The general process to access the spatial sound lab:
+**The general process to access the spatial sound lab:**
 
 [Go through the orientation](https://moodle.rca.ac.uk/mod/scorm/view.php?id=48079)
 
