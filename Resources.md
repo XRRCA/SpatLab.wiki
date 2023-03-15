@@ -20,6 +20,11 @@ Things to note:
 - The *baking* process takes place either locally on a Windows/Linux System set up with Docker (Need a PC with a lot of CPU cores, doesn't compute on the GPU)
 - Can also *bake* on the cloud using Azure Cloud Services (This costs money £££).
 
+## Steam Audio
+Pretty buggy, going to wait 
+[HomePage](https://valvesoftware.github.io/steam-audio/)
+[GithubReleases](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.1.3)
+
 # DAW Plugins
 ## Ambisonics (Spatial Audio mixing)
 
