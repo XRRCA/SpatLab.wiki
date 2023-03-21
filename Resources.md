@@ -1,31 +1,47 @@
 # Online Sources for Audio
 _Make sure that you adhere to the creators licensing and accred where used/edited/referenced (see [Creative Commons](https://creativecommons.org/licenses/) (CC) Licensing for more details)._
 
-#### Ambisonic
+### Ambisonic
 + [Ambisonic Toolkit example files](https://www.ambisonictoolkit.net/download/recordings/) - _includes some stereo sources_.
 + [Oculus Ambisonics Starter Pack](https://developer.oculus.com/downloads/package/oculus-ambisonics-starter-pack)
 + [Rode Ambisonic Sound Library](https://library.soundfield.com/)
 
-#### Other formats e.g. stereo, mono, etc
+### Other formats e.g. stereo, mono, etc
 + [BBC sound archive](https://sound-effects.bbcrewind.co.uk/) - _very cool mixer feature to create own quick soundscapes in browser_
 + [British Library Sounds](https://sounds.bl.uk/)
 + [Sonniss game audio archives](https://sonniss.com/gameaudiogdc)
 + [Freesound](https://freesound.org/)
 
-# Audio Packages for Game Engines
+# Audio SDK/Packages
 
 
-## Resonance Audio (**DEPRECIATED** But still works)
+
+## Spatializers
+
+### Microsoft HRTF Spatailizer
+
+A cross-platform spatializer plugin (supported on Windows and Android) that uses highly efficient spatial audio DSP processing algorithms.
+
+[Download most recent package here.](https://github.com/microsoft/spatialaudio-unity/releases/tag/v2.0.37)
+
+
+### Oculus Spatializer
+
+Package which comes with the [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) package needed for developing for Meta (Oculus) Quest 2, but also seperately [here](https://developer.oculus.com/downloads/audio/)
+
+
+
+## Audio Engines
+
+### Resonance Audio (**DEPRECIATED** But still works)
 
 Package by Google, which ha since been archived. Includes SDKs for Unity, Unreal, and also a JavaScript library for Web Audio Applications. Resonance Audio [simulates how sound waves interact with human ears](https://resonance-audio.github.io/resonance-audio/discover/concepts#simulating-sound-waves-interacting-with-human-ears) and their [environment](https://resonance-audio.github.io/resonance-audio/discover/concepts#simulating-sound-waves-interacting-with-their-environment).
 
 [Download](https://resonance-audio.github.io/resonance-audio/develop/downloads.html)
 
-## Oculus Spatializer
 
-Package which comes with the [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) package needed for developing for Meta (Oculus) Quest 2, but also seperately [here](https://developer.oculus.com/downloads/audio/)
 
-## Project Acoustics
+### Project Acoustics
 
 Wave acoustic engine for Unity and Unreal by Microsoft, following the research from Project Triton. It models waves rather than traditional raycasting to simulate occlusion, obstruction, portaling and reverberation. Incredibly realistic.
 
@@ -34,7 +50,7 @@ Things to note:
 - The *baking* process takes place either locally on a Windows/Linux System set up with Docker (Need a PC with a lot of CPU cores, doesn't compute on the GPU)
 - Can also *bake* on the cloud using Azure Cloud Services (This costs money £££).
 
-## Steam Audio
+### Steam Audio
 Pretty buggy, going to wait 
 [HomePage](https://valvesoftware.github.io/steam-audio/)
 [GithubReleases](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.1.3)
