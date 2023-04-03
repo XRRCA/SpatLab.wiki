@@ -8,6 +8,8 @@ This part of the series contains the following, the format of the session is giv
 * Sound Synthesis, Home Recording, and Sampling – videos cover using whatever you have, to record, process, and play with audio. The sound synthesis video uses Ableton Live 10, but concepts of synthesis are adaptable to many software and VSTs. (Videos)
 * Practice and Inspiration – for those new to audio, getting started is half the battle, this session introduces some DIY challenges to start producing content, intending to get you more familiar with tools like audio recording, Reaper, and VST instruments. (Workshops and meet-ups)
 
+***
+
 # Electroacoustic Composition, Sonic Arts, and Sound Design
 Electroacoustic composition is the confluence of several streams: musique concrète, Elektronische Musik, computer music, soundscape work, etc. It is sometimes known as acousmatic music, after the legendary practices of the Pythagoreans of listening to lectures from behind screens, without visual reference-points.
 
@@ -72,11 +74,7 @@ Weheliye A. G. (2005) Phonographies: Grooves in Sonic Afro Modernity. Duke Unive
 
 Witts, R. (1995) ‘Advice to Clever Children’ (aka ‘Stockhausen versus the Technocrats’), The Wire, Nov. 1995, available at: http://www.stockhausen.org/ksadvice.html
 
-
-***
-
-
-Acknowledgements
+## Acknowledgements
 Some information adapted from other sources, thanks go to:
 
 Thomas Deacon, Univeristy of Surrey
@@ -84,3 +82,19 @@ Thomas Deacon, Univeristy of Surrey
 [Brian Bridges, Ulster University](http://brianbridges.net/)
 
 Matt Lewis, RCA
+
+
+***
+
+
+# Digital Audio Basics
+
+Sound is a vibration in the air around us that we receive at our ears (and decode in our brains). Digital audio is simply ‘sound (accurately) described by numbers’. Digital audio is simply another means of encoding the air pressure vibration that is sound so that we can transmit or alter it. 
+
+This flow diagram shows how analogue signals are digitized to make digital audio signals.
+
+Sampling is the process of changing the continuously varying (analogue) signal into a discrete set of digital readings (number values for specified time intervals). The process in the image above shows an audio signal being sampled at a regular rate: this reads off the size (amplitude) of the air pressure variation for each time interval. We then have numbers that embody a simplified representation of the original audio (depending on how accurate our sampling system is). Accuracy in sampling depends on two things: amplitude resolution (bit depth) and frequency resolution (sample rate). Common numbers for good quality recordings include:
+
+Bit depth: 16, 24, 32
+
+Sample Rate: 44.1 kHz, 48 kHz, 96kHz (kHz = kilo-Hertz, so at 48 kHz a signal is sampled 48000 times per second).
