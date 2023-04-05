@@ -98,3 +98,56 @@ Sampling is the process of changing the continuously varying (analogue) signal i
 Bit depth: 16, 24, 32
 
 Sample Rate: 44.1 kHz, 48 kHz, 96kHz (kHz = kilo-Hertz, so at 48 kHz a signal is sampled 48000 times per second).
+
+
+***
+
+# Audio Files
+
+There are many different digital audio file types out there, here we go over the main ones you would use when making spatial sound in the studio. One of the key things to pay attention to is whether you are using Lossy or Lossless audio files. 
+
+## Lossy Audio Formats
+
+With lossy files some of the audio data is discarded as the original recording is compressed. Lossy formats often get used by streaming services like Spotify, and they are the preferred format on iTunes. Their small file sizes make them easy to download or stream.
+
+_Examples of lossy file types: AAC, MP3, OGG, WMA_
+
+## Lossless Audio Formats
+
+When recording and mixing, having the highest quality possible is ideal. With lossless file types all the sound information is preserved and stored. Lossless files give the highest quality possible, but they eat up your storage as you work.
+
+_Examples of lossless file types: FLAC, ALAC, AIFF, WAV_
+
+## Compatibility
+
+As you being to make compositions using different files and systems you may run into issues where certain file types are not natively supported on the machine you are using, i.e. FLAC on Mac. So just be aware to check that the files you want to use are compatible with the hardware and software you will use in your workflow.
+
+
+***
+
+
+# Digital Audio Workstations (DAWs)
+
+A Digital Audio Workstation (DAW) is a software application used for recording, editing, mixing, and producing digital audio. It is a comprehensive tool for music and audio production, combining a range of features such as multitrack recording, virtual instruments, MIDI sequencing, and audio effects processing.
+
+In a DAW, users can record and manipulate multiple tracks of audio simultaneously, edit and arrange these tracks, add effects, and mix them down to a final stereo or multichannel mix. Digital Audio Workstations have become an essential tool for musicians, producers, and sound engineers, as they offer a high degree of flexibility and creative control over the music production process.
+
+[You can watch this video to find out more about DAWs](https://www.youtube.com/watch?v=VJfMhuQYshA)
+
+There are several popular Digital Audio Workstations available on the market, some of which include:
+
+* [Pro Tools](https://www.avid.com/pro-tools?utm_campaign=pt_retier_q222--land&utm_source=google&utm_medium=paidsearch&utm_content=pt_main_sem&gclid=Cj0KCQjwuLShBhC_ARIsAFod4fIt0FPEHJGAMethpxF2r9-RpkcuDpBs0SJv3CBj0rv_rlPexmpLOEAaAqz3EALw_wcB): Developed by Avid, Pro Tools is a widely used DAW in the professional audio industry, known for its powerful editing and mixing capabilities.
+
+* [Logic Pro](https://www.apple.com/uk/logic-pro/): Developed by Apple, Logic Pro is a DAW that is popular among musicians and producers, known for its intuitive interface and powerful MIDI sequencing features.
+
+* [Ableton Live](https://www.ableton.com/en/): Ableton Live is a DAW that is popular among electronic music producers and performers, known for its unique Session View and real-time audio manipulation capabilities.
+
+* [FL Studio](https://www.image-line.com/): Developed by Image-Line, FL Studio is a DAW that is popular among beatmakers and electronic music producers, known for its intuitive interface and powerful pattern-based sequencer.
+
+* [Cubase](https://www.steinberg.net/cubase/): Developed by Steinberg, Cubase is a DAW that is popular among audio professionals, known for its powerful audio and MIDI editing capabilities.
+
+* [Reaper](https://www.reaper.fm/): Reaper is a low-cost, yet powerful DAW, that is popular among audio professionals and hobbyists alike.
+
+These are just a few examples of the many Digital Audio Workstations available, each with its own unique features and workflow.
+
+_In SpatLab, we use _mostly_ use **Reaper** for working in **spatial audio formats such as Ambisonics**, but you can also work in **Pro Tools** and **Ableton**. You can potentially use **Logic** if you attach your macbook to the audio interface._
