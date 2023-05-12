@@ -1,0 +1,1 @@
+RCA™ Royal College of Art™ are trademarks of the Royal College of Art
