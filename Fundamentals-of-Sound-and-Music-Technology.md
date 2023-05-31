@@ -254,6 +254,8 @@ In a more thorough example, [this art piece](https://disclaimer.org.au/contents/
 
 
 ### Additional research
++ [Bela](https://bela.io/) single board computer targetted towards audio interactions with minimal latency
++ [Daisy Seed](https://www.electro-smith.com/daisy/) cheaper microcontroller. Again, targetted towards audio interactions, with impressive latency and sampling rate. Both good for making instruments.
 + Check out the proceedings of [NIME](https://www.nime.org/) and [ICLI](https://liveinterfaces.ulusofona.pt/) conferences.
 + Artists and Designers
     [Yuri Suzuki](https://yurisuzuki.com/artist/)
