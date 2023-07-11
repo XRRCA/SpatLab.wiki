@@ -8,13 +8,13 @@ A lot of the tools and workflows have been developed from other peoples content,
 
 # Getting Started
 
-- If you are new to sound design and creating with audio, first look at the [Fundamentals of Sound and Music Technology](Fundamentals-of-Sound-and-Music-Technology) section.
+- If you are new to sound design and creating with audio, first look at the [[Fundamentals of Sound and Music Technology]] section.
 
-- For RCA students and staff who wish to use on-site facilities have a look at [Orientation and Induction](Orientation-and-Induction) and [Technical Support](8.-Technical-Support) pages.
+- For RCA students and staff who wish to use on-site facilities have a look at [[Orientation and Induction]] and [[Technical Support]] pages.
 
 # SpatLab Support
 
-- For content specific to Spatial Audio check out the [Spatial Audio Approaches](5.-Spatial-Audio-Approaches) section.
+- For content specific to Spatial Audio check out the [[Spatial Audio Approaches]] section.
 
 - For information on how to set up the Spatial Audio Lab at RCA White City.
 
