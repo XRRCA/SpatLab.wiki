@@ -41,10 +41,11 @@ Written scripting languages, also known as text-based programming languages, inv
 - Textual Representation: Programs are written using text-based code, which requires understanding the language's syntax and structure.
 - Flexibility and Expressiveness: Written scripting languages offer greater flexibility and expressiveness, allowing developers to create complex algorithms and handle intricate logic.
 
-Written scripting languages provide a more traditional programming approach and are often favored by experienced programmers or those who require more fine-grained control over their code. They offer a wider range of libraries, frameworks, and tools, enabling developers to create highly customized and optimized solutions. In audio contexts text-based programming is often associated with __live coding__.
+Written scripting languages provide a more traditional programming approach and are often favored by experienced programmers or those who require more fine-grained control over their code. They offer a wider range of libraries, frameworks, and tools, enabling developers to create highly customized and optimized solutions. In audio contexts text-based programming is often associated with **live coding**.
 
 Live coding for audio is a performance practice where musicians and artists create and manipulate sound in real-time using programming languages or specialized software. It combines the elements of live performance, improvisation, and coding to create immersive and interactive audio experiences.
-    __[gibber](https://gibber.cc/playground/index.html) is a fun web browser ide for playing with live coding audio-visual content__
+
+**[gibber](https://gibber.cc/playground/index.html) is a fun web browser ide for playing with live coding audio-visual content**
 
 ### SuperCollider
 
