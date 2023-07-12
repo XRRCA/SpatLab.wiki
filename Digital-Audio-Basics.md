@@ -15,22 +15,22 @@ Sample Rate: 44.1 kHz, 48 kHz, 96kHz (kHz = kilo-Hertz, so at 48 kHz a signal is
 
 ***
 
-# Audio Files
+## Audio Files
 
 There are many different digital audio file types out there, here we go over the main ones you would use when making spatial sound in the studio. One of the key things to pay attention to is whether you are using Lossy or Lossless audio files. 
 
-## Lossy Audio Formats
+### Lossy Audio Formats
 
 With lossy files some of the audio data is discarded as the original recording is compressed. Lossy formats often get used by streaming services like Spotify, and they are the preferred format on iTunes. Their small file sizes make them easy to download or stream.
 
 _Examples of lossy file types: AAC, MP3, OGG, WMA_
 
-## Lossless Audio Formats
+### Lossless Audio Formats
 
 When recording and mixing, having the highest quality possible is ideal. With lossless file types all the sound information is preserved and stored. Lossless files give the highest quality possible, but they eat up your storage as you work.
 
 _Examples of lossless file types: FLAC, ALAC, AIFF, WAV_
 
-## Compatibility
+### Compatibility
 
 As you being to make compositions using different files and systems you may run into issues where certain file types are not natively supported on the machine you are using, i.e. FLAC on Mac. So just be aware to check that the files you want to use are compatible with the hardware and software you will use in your workflow.
