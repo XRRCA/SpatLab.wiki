@@ -12,13 +12,36 @@ This part of the series deals with the following:
 
 # Facebook 360 Spatial Workstation
 
-DEPRECATED on look out for open source 360 video/audio follying tool.
+**DEPRECATED on look out for open source 360 video/audio follying tool.**
 
 # Ambisonics in Reaper
 
-Please see the Moodle course [Using Reaper in the Spatial Sound Lab](https://moodle.rca.ac.uk/mod/scorm/view.php?id=33803). This course requires completing the [Spatial Sound Lab Induction.](https://moodle.rca.ac.uk/mod/scorm/view.php?id=33845)
+Please see the Moodle course [Using Reaper in the Spatial Sound Lab](https://moodle.rca.ac.uk/mod/scorm/view.php?id=33803). This course requires completing the [Spatial Sound Lab Induction.](https://moodle.rca.ac.uk/mod/scorm/view.php?id=33845).
+You can also check out the [reaper templates](https://github.com/XRRCA/SpatLab/tree/main/templates/reaper) available in this repository, instructions are in the README.md
 
 # Getting Your Work Out There
+
+European centres with spatial audio facilities
+
+This list targets places where pieces can be performed, it doesn't include all the universities with more scientific spatial audio research facilities.
+
+- Call and response! London
+- Grenwich Uni, London
+- That place in highgate, London
+- BEAST, Birmingham
+- Belfast University
+- Northumbria University
+- ZKM, Karlsruhe
+- IRCAM, Paris
+- Spatial Sound Institute, Budapest
+- IEM, Graz
+- Hamburg Tech Uni
+
+Places to check for calls
+
+- https://spatialsoundinstitute.com/
+- https://sonicfield.org/
+- https://www.nottinghamcontemporary.org/exchange/sonic-continuum/
 
 # Locative Sound
 
