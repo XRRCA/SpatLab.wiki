@@ -4,7 +4,7 @@
 
 In the context of creative coding, visual scripting and written scripting languages offer different approaches to programming and expressing ideas. Let's explore the differences between the two:
 
-    __Example of a 220Hz sine wave oscillator with 0 phase and 0.5 amplitude__
+__Example of a 220Hz sine wave oscillator with 0 phase and 0.5 amplitude__
 | ![Example of sine wave oscillator in PlugData (Pd)](resources/Creative-Coding/plugData.png) | ![Example of sine wave oscillator in SuperCollider (sc)](resources/Creative-Coding/superCollider.png) |
 | :-: | :-: |
 | PlugData (Pd) | SuperCollider (sc) |
