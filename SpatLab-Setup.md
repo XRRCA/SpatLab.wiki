@@ -7,6 +7,7 @@
 ### Basic use of GLM
 
 The main page of the GLM software offers the basic monitoring system controls (Figure 22)
+
 1. System level
 2. Selection and activation of group presets.
     - __Spatial Audio 16.1__ ensures all speakers in the array are on for Ambisonic mixing and monitoring.
@@ -31,11 +32,10 @@ To clear solo state, click the empty cell or use right click and select ‘Play 
 Mute – Clicked loudspeaker will be muted.
 Info – Clicked loudspeaker information popup will be shown.
 Edit – Clicked loudspeaker acoustic editor will be shown.
-10.  The microphone SPL level, shown if the microphone connected.
-11.  The speaker layout honeycomb which describes the arrangemnent of the speakers. Use the loudspeaker click mode (8) to select what
+10. The microphone SPL level, shown if the microphone connected.
+11. The speaker layout honeycomb which describes the arrangemnent of the speakers. Use the loudspeaker click mode (8) to select what
 happen when loudspeaker is clicked.
-12.  ‘Play all’ when clicked when solo/mute state active.
-13.  The currently loaded system setup file and network status.
+12. ‘Play all’ when clicked when solo/mute state active.
+13. The currently loaded system setup file and network status.
 
 ## MOTU
-

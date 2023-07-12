@@ -18,7 +18,6 @@ A lot of the tools and workflows have been developed from other peoples content,
 
 - For information on how to set up the Spatial Audio Lab at RCA White City.
 
-
 Thanks to Thomas Deacon @ University of Surrey for a lot of the initial information in this wiki.
 
 ***
