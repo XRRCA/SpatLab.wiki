@@ -4,7 +4,7 @@
 
 In the context of creative coding, visual scripting and written scripting languages offer different approaches to programming and expressing ideas. Let's explore the differences between the two:
 
-__Example of a 220Hz sine wave oscillator with 0 phase and 0.5 amplitude__
+__Example of a 200Hz sine wave oscillator with 0 phase and 0.5 amplitude__
 | ![Example of sine wave oscillator in PlugData (Pd)](resources/Creative-Coding/plugData.png) | ![Example of sine wave oscillator in SuperCollider (sc)](resources/Creative-Coding/superCollider.png) |
 | :-: | :-: |
 | PlugData (Pd) | SuperCollider (sc) |
@@ -29,6 +29,8 @@ There's a a few 'nicer' distributions of Pd available. A good one is called [Plu
 ### Max/MSP
 Max/MSP, on the other hand, is a commercial visual programming language for music and multimedia developed by Cycling '74. Max/MSP has been around since the 1980s and has since been used in many different fields, including music, art, performance, and education. Max/MSP is known for its user-friendly interface and powerful tools for working with audio, video, and other multimedia.
 
+Inside Ableton Live Suite 11 you also have Max4Live (M4L), which contains a packaged version of Max/MSP which you can use to create custom instruments, audio effects, and midi effects.
+
 There is a cheaper license which is available with an educational email with `.ac.` such as: `blahblah@youruniveristy.ac.uk`.
 
 Both Pure Data and Max/MSP are popular among musicians, artists, and designers for their ability to create custom audio and multimedia applications without requiring extensive programming knowledge.
@@ -42,9 +44,14 @@ Written scripting languages, also known as text-based programming languages, inv
 Written scripting languages provide a more traditional programming approach and are often favored by experienced programmers or those who require more fine-grained control over their code. They offer a wider range of libraries, frameworks, and tools, enabling developers to create highly customized and optimized solutions. In audio contexts text-based programming is often associated with __live coding__.
 
 Live coding for audio is a performance practice where musicians and artists create and manipulate sound in real-time using programming languages or specialized software. It combines the elements of live performance, improvisation, and coding to create immersive and interactive audio experiences.
+    __[gibber](https://gibber.cc/playground/index.html) is a fun web browser ide for playing with live coding audio-visual content__
 
 ### SuperCollider
 
 [SuperCollider](https://supercollider.github.io/) is a powerful and versatile free open-source programming language and environment specifically designed for audio synthesis, composition, and performance. It provides a platform for real-time audio processing and algorithmic music creation. With the [Ambisonic ToolKit](https://www.ambisonictoolkit.net/download/supercollider/) (ATK) plugin suite you can perform vector based amplitude panning in real time.
 
 Both visual scripting and written scripting languages have their own strengths and weaknesses. Visual scripting excels in simplicity, accessibility, and quick prototyping, while written scripting languages offer more control, flexibility, and advanced functionality. The choice between the two depends on the specific needs and skill sets of the individual or team working on the creative coding project.
+
+## Resources
+
+
