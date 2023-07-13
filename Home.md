@@ -24,10 +24,10 @@ Thanks to Thomas Deacon @ University of Surrey for a lot of the initial informat
 
 To-do List
 
-- [ ] Overview
+- [ ] Home
 - [x] Orientation and Induction
 - [x] Fundamentals of sound and music technology
-- [ ] Creative Coding and Audio
+- [x] Creative Coding and Audio
 - [ ] Spatial Audio Approaches
 - [ ] Workflows and tutorials
   - [ ] videos
