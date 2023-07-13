@@ -112,3 +112,4 @@ By means of example, I would like to put forward the work of RCA Design Interact
 ## Working audio-visually
 + Working digitally, [change objects based on sounds](https://layeraudio.com/2018/07/18/adaptive-landscapes/)
 + For the more physical minded, [build your own dreammachine and improvise sounds with it](https://ultraculture.org/blog/2013/11/27/build-dream-machine/)
++ Examples of audio reactive work in p5.js by Kevin Lee ([Example 1](https://editor.p5js.org/mngyuan/sketches/Q75alNf_G), [Example 2](https://editor.p5js.org/mngyuan/sketches/6bLYkyJTZ)). 
