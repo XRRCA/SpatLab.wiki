@@ -1,4 +1,6 @@
->We don't cover the basics of programming here in this wiki, but if you want a quick and thorough introduction into programming (specifically C languages) you can check out the [unity-scripting](https://github.com/XRRCA/unity-scripting) repo which has a basic introduction in the _README.md_
+_We don't cover the basics of programming here in this wiki, but if you want a quick and thorough introduction into programming (specifically C languages) you can check out the [unity-scripting](https://github.com/XRRCA/unity-scripting) repo which has a basic introduction in the **README.md**._
+
+_For other resources more targeted towards **visually orientated creative coding**, check out the [Creative Coding Repo](https://github.com/XRRCA/CreativeCoding)._
 
 # Visual vs Written Programming
 
@@ -58,3 +60,4 @@ _[gibber](https://gibber.cc/playground/index.html) is a fun web browser ide for 
 Both visual scripting and written scripting languages have their own strengths and weaknesses. Visual scripting excels in simplicity, accessibility, and quick prototyping, while written scripting languages offer more control, flexibility, and advanced functionality. The choice between the two depends on the specific needs and skill sets of the individual or team working on the creative coding project.
 
 ## Resources
++ 
