@@ -42,7 +42,7 @@ Spaces and spatial arrangements create the container for our sonic experience of
 
 **Reverb** can occur naturally in any enclosed space, but it can also be artificially generated using electronic equipment, such as digital signal processors. Artificial reverb can be used in music production and live sound reinforcement to add depth and dimension to a sound or to create a sense of space or ambiance. Reverb can be adjusted to change its size, shape, and decay time to create different effects and enhance the overall sound of a recording or live performance.
 
-_Check out the [Resources](6.-Resources.md) section for software and plugins for experimenting with reverb._
+_Check out the [[Resources]] section for software and plugins for experimenting with reverb._
 
 
 ### Additional research
