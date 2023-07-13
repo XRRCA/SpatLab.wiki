@@ -1,16 +1,19 @@
 # Practice and Inspiration
 
 Below are some videos and links to practice related content, to begin with, we suggest investigating the following areas:
-* Deep Listening
-* Working with novel spaces and their psychoacoustic effects
-* Making weird instruments
-* Giving yourself compositional challenges
-* Using the body as a musical instrument
-* Working audio-visually
+* [Deep Listening](#deep-listening)
+* [Working with novel spaces and their psychoacoustic effects](#Novel-Spaces-and-their-Psychoacoustic-Effects)
+* [Making weird instruments](#Making-weird-instruments)
+* [Giving yourself compositional challenges](#Giving-yourself-compositional-challenges)
+* [Using the body as a musical instrument](#Using-the-body-as-a-musical-instrument)
+* [Working audio-visually](#Working-audio-visually)
 
 Within each of these areas, short technical guides or follow-ups are given.
 
 ## Deep Listening
+
+![credit to newyorker](https://media.newyorker.com/photos/59097c718b51cf59fc423e63/16:9/w_1280,c_limit/OBrien-Oliveros.jpg)
+
 
 _"Listening is directing attention to what is heard, gathering meaning, interpreting and deciding on action." (Pauline Oliveros)_
 
@@ -30,6 +33,8 @@ Some links to check out:
   * [Book](https://goodpress.co.uk/products/sonic-meditations-by-pauline-oliveros)
 
 ## Novel Spaces and their Psychoacoustic Effects
+
+![credit to Durham University](https://www.durham.ac.uk/media/durham-university/departments-/archaeology/Songs-of-the-Caves-1.jpg)
 
 Spaces and spatial arrangements create the container for our sonic experience of the everyday world. The sound of spaces is commonly associated with the term reverberation.
 
@@ -91,6 +96,9 @@ The junto project list contains a list of possible challenges, that link to prac
 
 
 ## The body as a musical instrument
+
+![Credit goes to Choi Ka Fai](https://www.ka5.info/1_PROSPECTUS/PROSPECTUS%20PIX/0-Project%20copy.jpg)
+
 By means of example, I would like to put forward the work of RCA Design Interactions student  Choi Ka Fai, whose project questions embodied knowledge and possibly new expressive meanings of agency, video below. Central to the project is the study of body movement in dance. Using electronic muscle stimulation, you can remotely control another’s actions or be controlled by previously recorded muscle memories. While entirely based in the now of technology, this work addresses complex issues of our bodies including memory, synchronicity, expressivity, and agency.
 
 
