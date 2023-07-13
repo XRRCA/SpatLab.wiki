@@ -2,6 +2,10 @@
 
 ## Synthesis
 
+<p align="center">
+  <img width="562" height="578" src="https://flossmanual.csound.com/resources/images/04-a-teiltoene_bild3.png">
+</p>
+
 Sound synthesis is the process of creating sound electronically or digitally, either through hardware or software, using various techniques and algorithms. Sound synthesis involves creating complex waveforms or sound textures that can be manipulated to produce a wide variety of sounds, from simple sine waves to complex timbres that resemble real-world instruments.
 
 There are several techniques used in sound synthesis, including [subtractive synthesis](https://en.wikipedia.org/wiki/Subtractive_synthesis), [additive synthesis](https://en.wikipedia.org/wiki/Additive_synthesis), [frequency modulation synthesis](https://en.wikipedia.org/wiki/Frequency_modulation_synthesis), [granular synthesis](https://en.wikipedia.org/wiki/Granular_synthesis), [wavetable synthesis](https://en.wikipedia.org/wiki/Wavetable_synthesis), and [physical modeling synthesis](https://en.wikipedia.org/wiki/Physical_modelling_synthesis). Each technique involves a different approach to creating and manipulating sound.
@@ -13,6 +17,8 @@ These videos outline the concepts above:
 
 Sound synthesis is used extensively in music production, film and video game sound design, and other multimedia applications. It allows sound designers and musicians to create unique and expressive sounds that can be tailored to specific contexts and purposes.
 
+If you want to play around with modular synthesis you can check out free open-source software such as [Cardinal](https://github.com/DISTRHO/Cardinal). Or if you're familiar with programming concepts [PlugData](https://plugdata.org/) (_which you can read more about in the [[Creating Coding and Audio]] section_).
+
 List of some Sound Designers who you could look at:
 + [Brian Eno](https://www.youtube.com/watch?v=vNwYtllyt3Q) - an English musician and producer who is known for his pioneering work in ambient music, using techniques such as tape looping, sampling, and synthesis.
 + [Richard D. James (Aphex Twin)](https://www.youtube.com/watch?v=Xw5AiRVqfqk) - an English electronic musician and producer who is known for his innovative use of synthesis, including the creation of his own custom software instruments.
@@ -21,9 +27,17 @@ List of some Sound Designers who you could look at:
 
 ## Field Recording
 
+<p align="center">
+  <img src="https://factmag-images.s3.amazonaws.com/wp-content/uploads/2014/11/CWatson.jpg" alt="credit to Fact Magazine 2014">
+</p>
+<p align="center">
+   <em>Candid Chris Watson</em>
+</p>
+
 Field recording is the practice of capturing sounds and audio in their natural environment, usually with a portable recording device or microphone. The purpose of field recording is to capture the sounds of a particular location or environment, and to preserve them for future use in various contexts, such as music production, sound design, film, and video game production.
 
 Field recording can involve capturing a wide range of sounds, from natural sounds like birdsongs, rain, or wind, to man-made sounds like traffic, machinery, or public spaces. Field recording can also involve capturing the sounds of people, conversations, and cultural events, such as festivals or ceremonies.
+
 
 Field recording is often used by musicians, sound designers, and film and video game producers as a way to create immersive and realistic soundscapes that can enhance the overall experience of the audience. It allows for the creation of unique and authentic sounds that cannot be replicated in a studio environment, and provides a rich source of inspiration for creative work.
 
