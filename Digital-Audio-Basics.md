@@ -12,12 +12,11 @@ Bit depth: 16, 24, 32
 
 Sample Rate: 44.1 kHz, 48 kHz, 96kHz (kHz = kilo-Hertz, so at 48 kHz a signal is sampled 48000 times per second).
 
-
 ***
 
 ## Audio Files
 
-There are many different digital audio file types out there, here we go over the main ones you would use when making spatial sound in the studio. One of the key things to pay attention to is whether you are using Lossy or Lossless audio files. 
+There are many different digital audio file types out there, here we go over the main ones you would use when making spatial sound in the studio. One of the key things to pay attention to is whether you are using Lossy or Lossless audio files.
 
 ### Lossy Audio Formats
 
@@ -34,3 +33,9 @@ _Examples of lossless file types: FLAC, ALAC, AIFF, WAV_
 ### Compatibility
 
 As you being to make compositions using different files and systems you may run into issues where certain file types are not natively supported on the machine you are using, i.e. FLAC on Mac. So just be aware to check that the files you want to use are compatible with the hardware and software you will use in your workflow.
+
+***
+
+[Return to Fundamentals of Sound and Music Technology](Fundamentals–of–Sound–and-Music-Technology)
+
+***

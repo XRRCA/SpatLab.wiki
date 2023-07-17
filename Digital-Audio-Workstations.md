@@ -68,3 +68,9 @@ Other tutorial resources can be found on YouTube, the key thing is to know the t
 ### Plugins
 
 See the [[Resources]] page for a list of plugins to use with DAWs.
+
+***
+
+[Return to Fundamentals of Sound and Music Technology](Fundamentals–of–Sound–and-Music-Technology)
+
+***

@@ -64,3 +64,7 @@ Composers notable for using sampling techniques:
 + [Burial](https://www.youtube.com/watch?v=Et5B-zfAIIo) - A UK electronic musician who is known for his use of found sounds and atmospheric samples in his music. His music is often described as "ghostly" and "haunted," and he has been praised for his ability to create immersive soundscapes.
 
 ***
+
+[Return to Fundamentals of Sound and Music Technology](Fundamentals–of–Sound–and-Music-Technology)
+
+***
