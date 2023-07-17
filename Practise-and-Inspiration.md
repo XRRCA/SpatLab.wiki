@@ -123,6 +123,6 @@ By means of example, I would like to put forward the work of RCA Design Interact
 
 ***
 
-[Return to Fundamentals of Sound and Music Technology](Fundamentals–of–Sound–and-Music-Technology)
+[Return to Fundamentals of Sound and Music Technology](Fundamentals-of-Sound-and-Music-Technology)
 
 ***

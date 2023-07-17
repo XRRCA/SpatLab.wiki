@@ -36,6 +36,6 @@ As you being to make compositions using different files and systems you may run 
 
 ***
 
-[Return to Fundamentals of Sound and Music Technology](Fundamentals–of–Sound–and-Music-Technology)
+[Return to Fundamentals of Sound and Music Technology](Fundamentals-of-Sound-and-Music-Technology)
 
 ***
