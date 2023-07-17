@@ -82,6 +82,8 @@ Thomas Deacon, University of Surrey
 
 Matt Lewis, RCA
 
-[Return](Fundamentals-of-Sound-and-Music-Technology)
+***
+
+[Return to Fundamentals of Sound and Music Technology](Fundamentals-of-Sound-and-Music-Technology)
 
 ***
