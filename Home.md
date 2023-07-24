@@ -9,14 +9,23 @@ A lot of the tools and workflows have been developed from other peoples content,
 # Getting Started
 
 - If you are new to sound design and creating with audio, first look at the [[Fundamentals of Sound and Music Technology]] section.
+  - In this section there are subchapters which focus on certain topics such as [[Sound Synthesis, Field Recording and Sampling]], or [[Practise and Inspiration]].
 
-- For RCA students and staff who wish to use on-site facilities have a look at [[Orientation and Induction]] and [[Technical Support]] pages.
+# Workshop Materials
+
+- Collections of files and written materials for running workshops on audio and interactivity.
+  - [Introduction to Interactive Audio]] for an short overview on creative coding softwares.
+    - ***Place workshops materials here***
+  - [[Introduction to Spatial Audio]] for a brief intro to Spatial Audio Mixing in Reaper.
+    - [Template for mixing spatial audio at home](https://github.com/XRRCA/SpatLab/tree/main/templates/reaper)
 
 # SpatLab Support
 
 - For content specific to Spatial Audio check out the [[Spatial Audio Approaches]] section.
 
-- For information on how to set up the Spatial Audio Lab at RCA White City.
+- For information about [Setting up the Spatial Audio Lab (SpatLab)](SpatLab-Setup).
+
+- For RCA students and staff who wish to use on-site facilities have a look at [[Orientation and Induction]] and [[Technical Support]] pages.
 
 Thanks to Thomas Deacon @ University of Surrey for a lot of the initial information in this wiki.
 
@@ -24,7 +33,7 @@ Thanks to Thomas Deacon @ University of Surrey for a lot of the initial informat
 
 To-do List
 
-- [ ] Home
+- [x] Home
 - [x] Orientation and Induction
 - [x] Fundamentals of sound and music technology
 - [x] Creative Coding and Audio
