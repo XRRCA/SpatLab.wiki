@@ -16,7 +16,7 @@ A lot of the tools and workflows have been developed from other peoples content,
 - Collections of files and written materials for running workshops on audio and interactivity.
   - [Introduction to Interactive Audio](Creative-Coding-and-Audio) for an short overview on creative coding softwares.
     - ***Place workshops materials here***
-  - [[Introduction to Spatial Audio]] for a brief intro to Spatial Audio Mixing in Reaper.
+  - Introduction to Spatial Audio for a brief intro to Spatial Audio Mixing in Reaper.
     - [Template for mixing spatial audio at home](https://github.com/XRRCA/SpatLab/tree/main/templates/reaper)
 
 # SpatLab Support
