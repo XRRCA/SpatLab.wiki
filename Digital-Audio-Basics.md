@@ -4,7 +4,7 @@ Sound is a vibration in the air around us that we receive at our ears (and decod
 
 This flow diagram shows how analogue signals are digitized to make digital audio signals.
 
-![Alt text](resources/Fundamentals-of-sound/sampling.png)
+![sampling diagram](resources/Fundamentals-of-sound/sampling.png)
 
 Sampling is the process of changing the continuously varying (analogue) signal into a discrete set of digital readings (number values for specified time intervals). The process in the image above shows an audio signal being sampled at a regular rate: this reads off the size (amplitude) of the air pressure variation for each time interval. We then have numbers that embody a simplified representation of the original audio (depending on how accurate our sampling system is). Accuracy in sampling depends on two things: amplitude resolution (bit depth) and frequency resolution (sample rate). Common numbers for good quality recordings include:
 
@@ -16,7 +16,7 @@ Sample Rate: 44.1 kHz, 48 kHz, 96kHz (kHz = kilo-Hertz, so at 48 kHz a signal is
 
 In the context of digital signal processing (DSP) for audio, block sizes and latency are important concepts that relate to the processing of audio signals in a computational system, such as a computer or a DSP chip. Let's delve into each of these concepts:
 
-<img src="resources/Fundamentals-of-sound/block-diagram.png"  width="60%" height="60%">
+![block diagram](resources/Fundamentals-of-sound/block-diagram.png)
 
 ## Block Sizes
 
