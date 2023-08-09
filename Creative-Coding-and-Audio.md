@@ -59,5 +59,14 @@ _[gibber](https://gibber.cc/playground/index.html) is a fun web browser ide for 
 
 Both visual scripting and written scripting languages have their own strengths and weaknesses. Visual scripting excels in simplicity, accessibility, and quick prototyping, while written scripting languages offer more control, flexibility, and advanced functionality. The choice between the two depends on the specific needs and skill sets of the individual or team working on the creative coding project.
 
+## Embedded Systems (Bela, Daisy, Teensy, Arduinoetc...)
+
+An embedded system is a microprocessor-based computer hardware system with software that is designed to perform a dedicated function, either as an independent system or as a part of a large system. At the core is an integrated circuit designed to carry out computation for real-time operations.
+
+You are probably familiar with Arduino microcontrollers, commonly used with sensors to create interactive artworks. However there are systems are better orientated to deal with audio running at low latency.
+Latency is the delay between an action and a result. When working in real-time audio processing and performance, this delay can make a difference in how the work is being percieved. You can read more about [Digital Signal Processing (DSP) here](Digital-Audio-Basics)
+
+As of 2023 there are two main embedded systems which we provide support for at RCA, which is the Bela, and the Daisy Seed.
+
 ## Resources
 + 

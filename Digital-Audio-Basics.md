@@ -12,6 +12,28 @@ Bit depth: 16, 24, 32
 
 Sample Rate: 44.1 kHz, 48 kHz, 96kHz (kHz = kilo-Hertz, so at 48 kHz a signal is sampled 48000 times per second).
 
+## Dealing with Audio in Blocks
+
+In the context of digital signal processing (DSP) for audio, block sizes and latency are important concepts that relate to the processing of audio signals in a computational system, such as a computer or a DSP chip. Let's delve into each of these concepts:
+
+<img src="resources/Fundamentals-of-sound/block-diagram.png"  width="60%" height="60%">
+
+## Block Sizes
+
+In digital signal processing, audio signals are typically processed in discrete chunks or blocks of samples. A sample is a single data point representing the amplitude of the audio signal at a specific point in time. Block sizes refer to the number of samples that are processed together as a group. These blocks are processed simultaneously, and various DSP operations, such as filtering, modulation, or analysis, are performed on each block. The block size affects the processing efficiency and the frequency resolution of the DSP operations.
+
+The choice of block size is a trade-off between processing efficiency and time-domain accuracy. Larger block sizes can lead to more efficient computation, as processing multiple samples at once can take advantage of parallel processing capabilities. However, larger block sizes also introduce a delay in processing since the system needs to collect a sufficient number of samples before processing can begin. This delay is known as processing _latency_.
+
+## Latency
+
+Latency in DSP for audio refers to the delay or time lag introduced by the processing of audio signals. It is the time it takes for an audio signal to travel through the DSP system from input to output. Latency can be a critical factor in real-time audio processing applications, such as live sound reinforcement, music production, or interactive audio applications, where low-latency processing is essential to maintain the natural feel and synchronization of audio.
+
+Low latency is achieved by minimizing the processing time required for each block of samples. This can be accomplished by using smaller block sizes, optimizing algorithms, and using hardware or software techniques that reduce computational overhead. In some cases, specialized DSP chips or audio interfaces with dedicated processing capabilities are used to achieve ultra-low latency.
+
+However, reducing latency must be balanced with the computational load and efficiency of the system. Extremely low-latency systems may require more processing power and resources, which can lead to higher costs or limitations in the complexity of processing that can be applied.
+
+In summary, block sizes and latency are crucial considerations in digital signal processing for audio. Block sizes impact processing efficiency and frequency resolution, while latency affects the delay introduced by processing. Striking the right balance between these factors is essential to achieve optimal audio quality and responsiveness in real-time audio applications.
+
 ***
 
 ## Audio Files
