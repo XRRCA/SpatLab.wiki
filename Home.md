@@ -1,6 +1,6 @@
 Welcome to the SpatLab wiki!
 
-_This repository is managed by the XR team at the Royal College of Art._
+_This  and the XR team at the Royal College of Art._
 
 A collection of sessions to address the design of sound and music for spatial audio. This can include sound for 360 video, games, XR projects, or installations. The series will introduce some tools and approaches to realising spatial sound projects.
 
