@@ -1,5 +1,5 @@
 # Online Sources for Audio
-
++
 _Make sure that you adhere to the creators licensing and accred where used/edited/referenced (see [Creative Commons](https://creativecommons.org/licenses/) (CC) Licensing for more details)._
 
 ### Ambisonic
@@ -16,6 +16,7 @@ _Make sure that you adhere to the creators licensing and accred where used/edite
 # Audio SDK/Packages
 
 ## Spatial Audio
+
 Software packages for extending spatial audio in game engines, middleware (e.g. FMOD Studio), or on the web.
 
 ### WebAudioAPI
@@ -38,7 +39,7 @@ Omnitone (by Google) is a JavaScript implementation of an ambisonic decoder that
 
 [Download from releases](https://github.com/3DTune-In/3dti_AudioToolkit/releases/tag/M20221031)
 
-### Microsoft HRTF Spatailizer
+### Microsoft HRTF Spatializer
 
 A cross-platform spatializer plugin (supported on Windows and Android) that uses highly efficient spatial audio DSP processing algorithms.
 
@@ -68,12 +69,27 @@ Pretty buggy, going to wait
 [HomePage](https://valvesoftware.github.io/steam-audio/)
 [GithubReleases](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.1.3)
 
-# VST Plugins
+# Plugins
 All plugins are free unless stated otherwise.
 ## Ambisonics (Spatial Audio mixing)
-- [IEM Plugin Suite](https://plugins.iem.at/)
-- [SPARTA Plugins](https://leomccormack.github.io/sparta-site/)
-- [Blue Ripple Sound 03A](https://www.blueripplesound.com/o3a_core)
+
++ [IEM Plugin Suite](https://plugins.iem.at/)
++ [SPARTA Plugins](https://leomccormack.github.io/sparta-site/)
++ [Blue Ripple Sound 03A](https://www.blueripplesound.com/o3a_core)
++ [Ambisonic ToolKit](https://www.ambisonictoolkit.net/)
+  + First Order Ambisonics (FOA) JS plugins for Reaper with lovely GUIs and interesting functions you can run on the soundfield which make it useful for follying soundscape for 360 video.
+  + UGens for SuperCollider.
+
+## Audio FX
+
++ [Valhalla](https://valhalladsp.com/) plugins, the free ones are Space Modulator, Freq Echo, and Super Massive which are great for ethereal soundscapes.
++ [Vital Synth](https://vital.audio/) Classic synth engine that has plenty of free features to get into audio synthesis.
++ [PaulXStretch](https://sonosaurus.com/paulxstretch/)
+
+
+## MIDI/Instruments
+
+
 
 # Guidelines
 ## Unity
