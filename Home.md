@@ -27,7 +27,9 @@ A lot of the tools and workflows have been developed from other peoples content,
 
 - For RCA students and staff who wish to use on-site facilities have a look at [[Orientation and Induction]] and [[Technical Support]] pages.
 
-Thanks to Thomas Deacon @ University of Surrey for a lot of the initial information in this wiki.
+# Resources
+
+- Useful list of tools, samples, software that can help you in your quest to make weird sounds move around in weird ways [click here](Resources).
 
 ***
 
@@ -46,3 +48,7 @@ To-do List
   - [ ] vst plugins
   - [ ] guidelines (move to Workflows and Tutorials)
 - [x] Technical Support
+
+***
+
+Thanks to Thomas Deacon @ University of Surrey for a lot of the initial information in this wiki.
