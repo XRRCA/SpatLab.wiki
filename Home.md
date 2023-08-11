@@ -42,11 +42,11 @@ To-do List
 - [ ] Spatial Audio Approaches
 - [ ] Workflows and tutorials
   - [ ] videos
-- [ ] Resources
+- [x] Resources
   - [x] online sources
   - [x] sdks
-  - [ ] vst plugins
-  - [ ] guidelines (move to Workflows and Tutorials)
+  - [x] vst plugins
+  - [x] guidelines (move to Workflows and Tutorials)
 - [x] Technical Support
 
 ***
