@@ -1,13 +1,15 @@
 # Online Sources for Audio
-+
+
 _Make sure that you adhere to the creators licensing and accred where used/edited/referenced (see [Creative Commons](https://creativecommons.org/licenses/) (CC) Licensing for more details)._
 
 ### Ambisonic
+
 + [Ambisonic Toolkit example files](https://www.ambisonictoolkit.net/download/recordings/) - _includes some stereo sources_.
 + [Oculus Ambisonics Starter Pack](https://developer.oculus.com/downloads/package/oculus-ambisonics-starter-pack)
 + [Rode Ambisonic Sound Library](https://library.soundfield.com/)
 
 ### Other formats e.g. stereo, mono, etc
+
 + [BBC sound archive](https://sound-effects.bbcrewind.co.uk/) - _very cool mixer feature to create own quick soundscapes in browser_
 + [British Library Sounds](https://sounds.bl.uk/)
 + [Sonniss game audio archives](https://sonniss.com/gameaudiogdc)
@@ -30,6 +32,7 @@ A JS library for first-order ambisonic (FOA) and higher-order ambisonic (HOA) pr
 [Documentation](https://github.com/polarch/JSAmbisonics)
 
 ### Omnitone
+
 Omnitone (by Google) is a JavaScript implementation of an ambisonic decoder that also allows you to binaurally render an ambisonic recording directly on the browser.
 [Documentation](https://googlechrome.github.io/omnitone/#home)
 
@@ -60,17 +63,23 @@ Package by Google, which ha since been archived. Includes SDKs for Unity, Unreal
 Wave acoustic engine for Unity and Unreal by Microsoft, following the research from Project Triton. It models waves rather than traditional raycasting to simulate occlusion, obstruction, portaling and reverberation. Incredibly realistic.
 
 Things to note:
-- You have to *bake* this data prior to runtime. This means that you can't have dynamic geometry in the scene (environment objects moving won't change the acoustic space)
-- The *baking* process takes place either locally on a Windows/Linux System set up with Docker (Need a PC with a lot of CPU cores, doesn't compute on the GPU)
-- Can also *bake* on the cloud using Azure Cloud Services (This costs money £££).
+
++ You have to _bake_ this data prior to runtime. This means that you can't have dynamic geometry in the scene (environment objects moving won't change the acoustic space).
++ The _baking_ process takes place either locally on a Windows/Linux System set up with Docker (Need a PC with a lot of CPU cores, doesn't compute on the GPU).
++ Can also _bake_ on the cloud using Azure Cloud Services (This costs money £££).
+
+[Github](https://github.com/microsoft/ProjectAcoustics)
 
 ### Steam Audio
-Pretty buggy, going to wait 
+
+Pretty buggy, going to wait until had a proper look at before providing support.
 [HomePage](https://valvesoftware.github.io/steam-audio/)
 [GithubReleases](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.1.3)
 
 # Plugins
+
 All plugins are free unless stated otherwise.
+
 ## Ambisonics (Spatial Audio mixing)
 
 + [IEM Plugin Suite](https://plugins.iem.at/)
@@ -83,19 +92,26 @@ All plugins are free unless stated otherwise.
 ## Audio FX
 
 + [Valhalla](https://valhalladsp.com/) plugins, the free ones are Space Modulator, Freq Echo, and Super Massive which are great for ethereal soundscapes.
-+ [Vital Synth](https://vital.audio/) Classic synth engine that has plenty of free features to get into audio synthesis.
-+ [PaulXStretch](https://sonosaurus.com/paulxstretch/)
-
++ [PaulXStretch](https://sonosaurus.com/paulxstretch/) mad timestretch, from the paulstretch algorithm found in Audacity.
++ [PlugData](https://plugdata.org/) PureData wrapped in a lovely interface with additional libraries which make it feel like Max/MSP but FREE! Also able to load as a VST or LV2 in a DAW of your choice so a bit similar to Max4Live in Ableton.
++ [PanCake](https://www.cableguys.com/pancake.html) fun little stereo panner which can be beat synced.
 
 ## MIDI/Instruments
 
++ [Vital Synth](https://vital.audio/) Classic synth engine that has plenty of free features to get into audio synthesis.
++ [Cardinal](https://github.com/DISTRHO/Cardinal) free open-source build of VCV rack - modular/eurorack synth emulator which can be ported as a plugin or standalone.
++ [GateLab](https://audiomodern.com/shop/plugins/gatelab/) fun little sequencer for quickly drawing up patterns.
 
+# Guidelines for working with Ambisonics
 
-# Guidelines
 ## Unity
+
 [Unity Documentation on Ambisonic Audio Support](https://docs.unity3d.com/Manual/AmbisonicAudio.html)
 
 ## Unreal
 
+[Documentation for Ambisonics](https://docs.unrealengine.com/4.27/en-US/WorkingWithAudio/Nativesoundfield/)
+
 ## Youtube
+
 [Google's documentation of requirements](https://support.google.com/youtube/answer/6395969#zippy=%2Cspatial-audio-requirements%2Cminimum-requirements-for-spatial-audio)
