@@ -23,4 +23,4 @@ _You don't have to turn on the PC if you're using your own laptop but handy to h
 
 ![Alt text](resources/Using-your-laptop-in-spatlab/monitor-controls-spatlab.jpg)
 
-![Alt text](resources/Using-your-laptop-in-spatlab/monitor-spatlab.gif)
+![Alt text](resources/Using-your-laptop-in-spatlab/monitor-screen-spatlab.gif)
