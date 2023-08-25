@@ -1,6 +1,6 @@
 Welcome to the SpatLab wiki!
 
-_This  and the XR team at the Royal College of Art._
+_This repo is managed by Kyle Ramsey and the XR team at the Royal College of Art._
 
 A collection of sessions to address the design of sound and music for spatial audio. This can include sound for 360 video, games, XR projects, or installations. The series will introduce some tools and approaches to realising spatial sound projects.
 
@@ -24,6 +24,8 @@ A lot of the tools and workflows have been developed from other peoples content,
 - For content specific to Spatial Audio check out the [[Spatial Audio Approaches]] section.
 
 - For information about [Setting up the Spatial Audio Lab (SpatLab)](SpatLab-Setup).
+
+- Info about [Using your own laptop in SpatLab](Using-your-own-laptop-in-SpatLab)
 
 - For RCA students and staff who wish to use on-site facilities have a look at [[Orientation and Induction]] and [[Technical Support]] pages.
 
