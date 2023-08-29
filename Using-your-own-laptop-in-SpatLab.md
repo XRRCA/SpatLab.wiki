@@ -37,3 +37,19 @@ To be able to correctly set up the routing of audio from your laptop to the spea
 You also may need the [GLM Software](https://www.genelec.com/glm) to be able to control the presets and volume of speakers if you don't have the main Spatlab PC on, if you do this you will need to load the correct _.sam_ file as shown below (you will need to download this [repository](https://github.com/XRRCA/SpatLab)).
 
 ![Alt text](resources/Using-your-laptop-in-spatlab/glm-samfile.png)
+
+## Step 5: Check Audio Settings
+
+You may need to adjust your audio settings for your specific software/operating system
+
+### Windows
+
+![Alt text](resources/Using-your-laptop-in-spatlab/windows-audiocheck.gif)
+
+### MacOS
+
+![Alt text](resources/Using-your-laptop-in-spatlab/mac-audiocheck.gif)
+
+### Reaper
+
+![Alt text](resources/Using-your-laptop-in-spatlab/reaper-audiocheck.gif)
