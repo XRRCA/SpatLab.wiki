@@ -1,5 +1,7 @@
 # Spatlab Setup
 
+For RCA Students and Staff, they can access video tutorials [Here](https://moodle.rca.ac.uk/mod/book/view.php?id=55460)
+
 ## GLM
 
 ![glm-overview](resources/SpatlabSetup/glm-overview.png)
