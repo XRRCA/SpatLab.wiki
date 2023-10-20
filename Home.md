@@ -23,7 +23,8 @@ A lot of the tools and workflows have been developed from other peoples content,
 
 - For content specific to Spatial Audio check out the [[Spatial Audio Approaches]] section.
 
-- For information about [Setting up the Spatial Audio Lab (SpatLab)](SpatLab-Setup).
+- For information about [Setting up the Spatial Audio Lab (SpatLab)](SpatLab-Setup) 
+  - [Videos available on RCA Moodle](https://moodle.rca.ac.uk/mod/book/view.php?id=55460).
 
 - Info about [Using your own laptop in SpatLab](Using-your-own-laptop-in-SpatLab)
 
