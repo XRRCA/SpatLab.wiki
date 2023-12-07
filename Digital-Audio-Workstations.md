@@ -22,7 +22,7 @@ There are several popular Digital Audio Workstations available on the market, so
 
 These are just a few examples of the many Digital Audio Workstations available, each with its own unique features and workflow.
 
-_In SpatLab, we use_mostly_ use **Reaper** for working in **spatial audio formats such as Ambisonics**, but you can also work in **Pro Tools** and **Ableton**. You can potentially use **Logic** if you attach your macbook to the audio interface._
+_In SpatLab, we mostly use **Reaper** for working in **spatial audio formats such as Ambisonics**, but you can also work in **Pro Tools** and **Ableton**. You can potentially use **Logic** if you attach your macbook to the audio interface._
 
 ***
 
