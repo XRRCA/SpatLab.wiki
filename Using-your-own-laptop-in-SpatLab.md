@@ -34,7 +34,7 @@ Using the controls on the back of monitor, you can change the input to USB-C/HDM
 
 To be able to correctly set up the routing of audio from your laptop to the speakers, you'll need the [MOTU Pro Audio Installer](https://motu.com/en-us/download/product/322/?details=true).
 
-You also may need the [GLM Software](https://www.genelec.com/glm) to be able to control the presets and volume of speakers if you don't have the main Spatlab PC on, if you do this you will need to load the correct _.sam_ file as shown below (you will need to download this [zip file](https://drive.google.com/file/d/1ISYeOYoZDG6o7QElyZQszAww-FNcivAz/view?usp=drive_link) containing the .sam file + impulse repsonses for the room).
+You also may need the [GLM Software](https://www.genelec.com/glm) to be able to control the presets and volume of speakers if you don't have the main Spatlab PC on, if you do this you will need to load the correct _.sam_ file as shown below (you will need to download this [zip file](https://github.com/XRRCA/SpatLab/raw/refs/heads/main/SpatLab-Config-Files/Settings%20GLM/Current/GLM_Setup.zip) containing the .sam file + impulse repsonses for the room).
 
 ![Alt text](resources/Using-your-laptop-in-spatlab/glm-samfile.png)
 
